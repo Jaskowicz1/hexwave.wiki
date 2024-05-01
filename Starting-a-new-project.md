@@ -17,13 +17,3 @@ It should come up with a pop-up asking for some info about the video.
 *Note: If you click outside the pop-up, it will close. Not to worry though, if you click "Add Video" again, it'll reappear with all your info that you typed out!*
 
 The fields that are required here are ID, Name, Linked To, Video Path.
-
-## Starting the server
-
-The process here is very similar to starting a client, you simply just need to construct the object you just made and call "Start Server"!
-
-![image](https://github.com/Jaskowicz1/RCONUE/assets/46899449/fc73baeb-a99a-4e44-a7ce-2e4ac291fa04)
-
-**You should note that the password CAN NOT be empty, there has to be a password.**
-
-From here, we can now connect to it from an external source and see that the connection was successful and doing "/test" gave us our custom answer and "/help" gave us the generic answer!
